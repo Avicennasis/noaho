@@ -155,7 +155,7 @@ private:
    // <Node>s are stored by value so, it's expensive when you're
    // building the tree (but still O(n)), but, it saves some bytes in
    // pointers (esp. on 64 bit machines) and enhances continuity (ie
-   // prefetchability of cache)). At least, that's the author's
+   // prefetchability of cache).. At least, that's the author's
    // untested reason for doing it this way.
    Nodes nodes;
    std::deque<unsigned short> lengths;
